@@ -24,3 +24,7 @@ A simple Python/OpenCV based toolkit that allows:
 ## Notes
 - Press 'q' in the video window to stop recording.
 - For saving images, provide filename with extension (e.g. out.jpg).
+
+---
+
+*Founder of [PaperPlanePDF.me](https://paperplanepdf.me), an advanced PDF editor. Use it for free without signing in; some advanced features require an account, with 10 free OCR/AI uses per day.*
